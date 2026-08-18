@@ -1,0 +1,17 @@
+# MoonleafCore color scheme configuration
+# Use '&' for color/formatting codes (e.g. '&a' = green, '&c' = red)
+
+color-scheme:
+  # General message colors
+  success: '&a'
+  error: '&c'
+  warning: '&e'
+  info: '&b'
+  neutral: '&7'
+  # Optional global prefix for prefixed messages
+  prefix: '&3[Moonleaf]&r '
+
+staff-chat:
+  # Available placeholders: {caller}, {message}
+  staff-format: '&3[S] &e{caller}: &b{message}'
+  management-format: '&4[M] &c{caller}: &b{message}'

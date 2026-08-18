@@ -1,0 +1,65 @@
+name: MoonleafCore
+version: '${version}'
+
+main: net.moonleafmc.moonleafCore.MoonleafCore
+api-version: '26.1'
+
+commands:
+  s:
+    description: Send a message to staff chat
+    usage: /s <message>
+    permission: moonleafmc.cmd.s
+  m:
+    description: Send a message to management chat
+    usage: /m <message>
+    permission: moonleafmc.cmd.m
+  feed:
+    description: Feed yourself or another player
+    usage: /feed [player]
+    permission: moonleafmc.cmd.feed
+  heal:
+    description: Heal yourself or another player
+    usage: /heal [player]
+    permission: moonleafmc.cmd.heal
+  gamemode:
+    description: Change a player's gamemode
+    usage: /gamemode <mode> [player]
+    aliases: [gm]
+    permission: moonleafmc.cmd.gamemode
+  teleport:
+    description: Teleport a player
+    usage: /teleport <target> [destination|x y z]
+    aliases: [tp]
+    permission: moonleafmc.cmd.teleport
+  hat:
+    description: Put an item in your head
+    usage: /hat
+    aliases: [h]
+  skull:
+    description: Give yourself a skull of a player
+    permission: moonleafmc.cmd.skull
+
+
+permissions:
+  moonleafmc.cmd.skull:
+    description: Allows a player to use /skull
+    default: op
+  moonleafmc.cmd.s:
+    description: Allows a player to use staff chat
+    default: op
+  moonleafmc.cmd.m:
+    description: Allows a player to use management chat
+    default: op
+  moonleafmc.cmd.feed:
+    description: Allows a player to use /feed
+    default: op
+  moonleafmc.cmd.heal:
+    description: Allows a player to use /heal
+    default: op
+  moonleafmc.cmd.gamemode:
+    description: Allows a player to use /gamemode
+    default: op
+  moonleafmc.cmd.teleport:
+    description: Allows a player to use /teleport
+    default: op
+
